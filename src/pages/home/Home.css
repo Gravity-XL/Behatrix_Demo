@@ -1,0 +1,134 @@
+/* HOME */
+
+/* Contenitore delle due colonne: testo e cubo */
+.hero-content {
+  flex: 1;                               
+  display: grid;
+  grid-template-columns: 1.05fr 0.95fr;  /* due colonne, quella del testo un po' più larga */
+  align-items: center;
+  gap: 40px;
+  max-width: 1250px;
+  width: 100%;
+  margin: 0 auto;                    
+}
+
+/* ----- Colonna dei testi ----- */
+
+.hero-text {
+  max-width: 600px;
+  position: relative;
+  z-index: 1;
+}
+
+/* Scritta piccola sopra il titolo */
+.eyebrow {
+  display: inline-block;
+  color: #8d9bc3;
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 3px;
+  margin-bottom: 27px;
+}
+
+/* Titolo */
+.hero-text h1 {
+  font-size: clamp(42px, 5.2vw, 72px);  /* si adatta allo schermo: minimo 42px, massimo 72px */
+  line-height: 1.08;
+  letter-spacing: -3px;
+  font-weight: 700;
+  margin: 0 0 26px;
+}
+
+/* testo sfumato */
+.hero-text h1 span {
+  background: linear-gradient(90deg, #a68aff, #6c8cff);
+  -webkit-background-clip: text;  /* serve per Safari */
+  background-clip: text;          /* applica la sfumatura solo al testo */
+  color: transparent;
+}
+
+
+.hero-text > p {
+  color: #aab4d0;
+  font-size: 16px;
+  line-height: 1.9;
+  max-width: 510px;
+  margin: 0;
+}
+
+/* ----- Box informativo ----- */
+
+.info-panel {
+  display: flex;
+  align-items: center;
+  gap: 17px;
+  max-width: 460px;
+  margin-top: 42px;
+  padding: 20px;
+  border: 1px solid rgba(151, 169, 220, 0.18);
+  border-radius: 13px;
+  background: rgba(255, 255, 255, 0.035);
+  backdrop-filter: blur(12px);  /* sfoca quello che c'è dietro (effetto vetro) */
+}
+
+/* Icona a stellina */
+.info-icon {
+  color: #a78bfa;
+  font-size: 27px;
+}
+
+/* Titolo del box */
+.info-panel strong {
+  font-size: 14px;
+  font-weight: 600;
+}
+
+/* Testo del box */
+.info-panel p {
+  color: #8793b5;
+  font-size: 12px;
+  margin: 7px 0 0;
+}
+
+/* ----- Colonna del cubo ----- */
+
+/* Contenitore che centra il componente Cube */
+.hero-visual {
+  min-height: 420px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+}
+
+/* ===== RESPONSIVE ===== */
+
+/* Tablet e telefoni: le colonne vanno una sotto l'altra */
+@media (max-width: 768px) {
+  .hero-content {
+    grid-template-columns: 1fr;  /* una sola colonna */
+    gap: 10px;
+    padding: 65px 0 40px;
+  }
+
+  .hero-text h1 {
+    font-size: 48px;
+  }
+
+  .hero-visual {
+    min-height: 280px;
+  }
+}
+
+/* Telefoni piccoli */
+@media (max-width: 480px) {
+  .hero-text h1 {
+    font-size: 41px;
+    letter-spacing: -2px;
+  }
+
+  .eyebrow {
+    font-size: 9px;
+    letter-spacing: 2px;
+  }
+}

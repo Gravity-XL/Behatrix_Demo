@@ -1,0 +1,63 @@
+/* HEADER (barra in alto) */
+
+/* Barra: logo a sinistra, stato a destra */
+.navbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;  
+  position: relative;
+  z-index: 2;                      
+}
+
+/* Logo: lettera + nome */
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  font-size: 25px;
+  font-weight: 700;
+  letter-spacing: -1px;
+}
+
+/* Quadratino con la lettera B */
+.brand-symbol {
+  width: 35px;
+  height: 35px;
+  display: grid;
+  place-items: center;  /* centra la lettera nel quadrato */
+  border: 1px solid rgba(255, 255, 255, 0.5);
+  border-radius: 10px;
+  font-size: 21px;
+}
+
+/* Testo */
+.status {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  color: #aab4d0;
+  font-size: 13px;
+  letter-spacing: 0.5px;
+}
+
+/* Pallino luminoso */
+.status-dot {
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;          
+  background: #49d9e8;
+  box-shadow: 0 0 12px #49d9e8;  /* effetto luce */
+}
+
+/* ===== RESPONSIVE ===== */
+
+/* Telefoni piccoli */
+@media (max-width: 480px) {
+  .status {
+    font-size: 10px;
+  }
+
+  .brand {
+    font-size: 21px;
+  }
+}

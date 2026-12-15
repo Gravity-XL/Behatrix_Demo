@@ -1,0 +1,21 @@
+/* FOOTER */
+
+.footer {
+  display: flex;
+  justify-content: space-between;                  
+  color: #66718f;
+  font-size: 10px;
+  letter-spacing: 1.5px;
+  padding-top: 22px;
+  border-top: 1px solid rgba(255, 255, 255, 0.08);  
+}
+
+/* ===== RESPONSIVE ===== */
+
+/* Tablet e telefoni */
+@media (max-width: 768px) {
+  .footer {
+    gap: 15px;
+    flex-wrap: wrap;  /* se non c'è spazio, il testo va a capo */
+  }
+}
