@@ -2,7 +2,8 @@
 
 /* Contenitore delle due colonne: testo e cubo */
 .hero-content {
-  flex: 1;                               
+  flex: 1;
+  min-height: calc(100vh - 110px);  /* la prima sezione riempie lo schermo: altezza dello schermo meno lo spazio dell'header */
   display: grid;
   grid-template-columns: 1.05fr 0.95fr;  /* due colonne, quella del testo un po' più larga */
   align-items: center;
@@ -32,7 +33,7 @@
 
 /* Titolo */
 .hero-text h1 {
-  font-size: clamp(42px, 5.2vw, 72px);  /* si adatta allo schermo: minimo 42px, massimo 72px */
+  font-size: clamp(42px, 5.2vw, 72px);  /* si adatta allo schermo */
   line-height: 1.08;
   letter-spacing: -3px;
   font-weight: 700;
@@ -42,7 +43,7 @@
 /* testo sfumato */
 .hero-text h1 span {
   background: linear-gradient(90deg, #a68aff, #6c8cff);
-  -webkit-background-clip: text;  /* serve per Safari */
+  -webkit-background-clip: text; 
   background-clip: text;          /* applica la sfumatura solo al testo */
   color: transparent;
 }
@@ -69,7 +70,7 @@
   border: 1px solid rgba(151, 169, 220, 0.18);
   border-radius: 13px;
   background: rgba(255, 255, 255, 0.035);
-  backdrop-filter: blur(12px);  /* sfoca quello che c'è dietro (effetto vetro) */
+  backdrop-filter: blur(12px);  /* sfoca quello che c'è dietro */
 }
 
 /* Icona a stellina */
@@ -127,146 +128,6 @@
     font-size: 41px;
     letter-spacing: -2px;
   }
-
-  
-/* ========================================
-   SECONDA SEZIONE - APPROCCIO
-======================================== */
-
-.approach-content {
-  max-width: 1250px;
-  width: 100%;
-  margin: 0 auto;
-  padding: 120px 0 100px;
-}
-
-/* Introduzione */
-
-.approach-intro {
-  max-width: 850px;
-  margin-bottom: 115px;
-}
-
-.approach-eyebrow {
-  display: inline-block;
-  color: #8d9bc3;
-  font-size: 11px;
-  font-weight: 600;
-  letter-spacing: 3px;
-  margin-bottom: 27px;
-}
-
-.approach-intro h2 {
-  font-size: clamp(36px, 4.5vw, 58px);
-  line-height: 1.15;
-  letter-spacing: -2px;
-  font-weight: 700;
-  margin: 0 0 20px;
-}
-
-.approach-intro h3 {
-  font-size: 25px;
-  font-weight: 600;
-  color: #a68aff;
-  margin: 0 0 18px;
-}
-
-.approach-intro p,
-.approach-principle p {
-  color: #aab4d0;
-  font-size: 16px;
-  line-height: 1.9;
-  max-width: 650px;
-  margin: 0;
-}
-
-/* Principio dei tre assi */
-
-.approach-principle {
-  max-width: 850px;
-  margin-bottom: 55px;
-}
-
-.approach-principle h2 {
-  font-size: clamp(30px, 3.5vw, 46px);
-  line-height: 1.2;
-  letter-spacing: -1.5px;
-  font-weight: 700;
-  margin: 0 0 22px;
-}
-
-/* Tre concetti */
-
-.approach-axes {
-  display: grid;
-  grid-template-columns: repeat(3, 1fr);
-  gap: 45px;
-}
-
-.approach-axis {
-  padding-top: 22px;
-  border-top: 1px solid rgba(151, 169, 220, 0.25);
-}
-
-.approach-axis span {
-  color: #a78bfa;
-  font-size: 12px;
-  letter-spacing: 2px;
-}
-
-.approach-axis h3 {
-  font-size: 23px;
-  font-weight: 600;
-  margin: 15px 0 12px;
-}
-
-.approach-axis p {
-  color: #8793b5;
-  font-size: 14px;
-  line-height: 1.8;
-  margin: 0;
-}
-
-/* Responsive */
-
-@media (max-width: 768px) {
-  .approach-content {
-    padding: 75px 24px 60px;
-  }
-
-  .approach-intro {
-    margin-bottom: 75px;
-  }
-
-  .approach-intro h2 {
-    font-size: 38px;
-    letter-spacing: -1.5px;
-  }
-
-  .approach-principle h2 {
-    font-size: 32px;
-  }
-
-  .approach-axes {
-    grid-template-columns: 1fr;
-    gap: 35px;
-  }
-}
-
-@media (max-width: 480px) {
-  .approach-intro h2 {
-    font-size: 32px;
-  }
-
-  .approach-intro h3 {
-    font-size: 22px;
-  }
-
-  .approach-principle h2 {
-    font-size: 28px;
-  }
-}
-
 
   .eyebrow {
     font-size: 9px;

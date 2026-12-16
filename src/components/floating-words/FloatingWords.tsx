@@ -17,8 +17,8 @@ const words: string[] = [
   'LOGIC',
   'EVOLUTION',
 ]
-const test = ['A', 'B', 'C']
-test.map((item) => console.log(item))
+
+// Componente FloatingWords: mostra le parole che compaiono intorno al cubo
 function FloatingWords() {
   return (
     <div className="floating-words">

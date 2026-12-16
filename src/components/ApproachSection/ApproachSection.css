@@ -5,12 +5,13 @@
 
 .approach-section {
     position: relative;
-    padding: 100px max(7%, calc((100% - 1250px) / 2)) 90px;
+    max-width: 1250px;      /* stessa larghezza massima della prima sezione */
+    width: 100%;
+    margin: 0 auto;         /* centrata e allineata al testo della prima sezione */
+    padding: 100px 0 90px;  /* i margini a destra e sinistra li dà già il contenitore .hero */
     overflow: hidden;
     color: #ffffff;
-    background:
-      radial-gradient(ellipse at 75% 55%, rgba(91, 73, 180, 0.09), transparent 42%),
-      linear-gradient(180deg, #080b19 0%, #090d1d 100%);
+    /* niente sfondo: usa quello della pagina, così non si vede un riquadro intorno alla sezione */
   }
   
   /* =========================================
@@ -227,7 +228,7 @@
     isolation: isolate;
   }
   
-  /* Griglia geometrica molto discreta */
+  /* Griglia geometrica */
   
   .model-grid {
     position: absolute;
@@ -409,31 +410,6 @@
     }
   }
   
-  /* Coordinate */
-  
-  .model-coordinate {
-    position: absolute;
-    color: rgba(160, 174, 218, 0.55);
-    font-size: 9px;
-    letter-spacing: 1.5px;
-  }
-  
-  .coordinate-one {
-    left: 17%;
-    bottom: 30px;
-  }
-  
-  .coordinate-two {
-    left: 50%;
-    bottom: 5px;
-    transform: translateX(-50%);
-  }
-  
-  .coordinate-three {
-    right: 17%;
-    bottom: 30px;
-  }
-  
   /* =========================================
      CAPTION
   ========================================= */
@@ -487,7 +463,7 @@
   
   @media (max-width: 600px) {
     .approach-section {
-      padding: 75px 6% 60px;
+      padding: 75px 0 60px; 
     }
   
     .approach-divider {
@@ -502,10 +478,6 @@
     }
   
     .model-geometry {
-      display: none;
-    }
-  
-    .model-coordinate {
       display: none;
     }
   

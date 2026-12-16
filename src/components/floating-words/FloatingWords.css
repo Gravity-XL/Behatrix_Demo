@@ -119,28 +119,6 @@
       transform: translateY(-8px);
     }
   }
-
-  @keyframes word-appear {
-    0%, 100% {
-      opacity: 0;
-      transform: translateY(8px);
-    }
-  
-    15% {
-      opacity: 0.55;
-      transform: translateY(0);
-    }
-  
-    28% {
-      opacity: 0.55;
-      transform: translateY(-2px);
-    }
-  
-    45% {
-      opacity: 0;
-      transform: translateY(-8px);
-    }
-  }
   
   /* Movimento leggero delle parole */
   @keyframes word-float {

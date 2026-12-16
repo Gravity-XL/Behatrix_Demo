@@ -8,11 +8,18 @@
   padding: 38px 7%;
   color: #ffffff;
 
-  /* Due luci sfumate sopra lo sfondo scuro */
-  background:
+  /* Colore di sfondo di tutta la pagina */
+  background-color: #070b1d;
+
+  /* Due luci sfumate: viola a sinistra e blu a destra */
+  background-image:
     radial-gradient(ellipse at 12% 48%, rgba(91, 39, 183, 0.25), transparent 38%),
-    radial-gradient(ellipse at 83% 48%, rgba(0, 130, 255, 0.20), transparent 38%),
-    #070b1d;
+    radial-gradient(ellipse at 83% 48%, rgba(0, 130, 255, 0.20), transparent 38%);
+
+  /* Le luci occupano solo la prima schermata,
+     così restano dietro al testo e al cubo anche ora che la pagina è più lunga */
+  background-size: 100% 100vh;
+  background-repeat: no-repeat;
 }
 
 /* ===== RESPONSIVE ===== */
