@@ -1,0 +1,168 @@
+
+/* ========================================
+   FLOATING WORDS
+======================================== */
+
+.floating-words {
+    position: absolute;
+    inset: 0;
+    pointer-events: none;
+    z-index: 5;
+    overflow: visible;
+  }
+  
+  /* Stile comune delle parole */
+  
+  .floating-word {
+    position: absolute;
+    font-family: inherit;
+    font-size: 10px;
+    font-weight: 400;
+    letter-spacing: 2.8px;
+    white-space: nowrap;
+    color: #ffffff;
+    opacity: 0;
+  
+    animation:
+      word-appear 14s ease-in-out infinite,
+      word-float 6s ease-in-out infinite alternate;
+  
+    animation-delay:
+      calc(var(--word-index) * 2.5s),
+      0s;
+  }
+  
+
+  
+  /* Posizioni delle parole */
+  
+  .floating-word:nth-child(1) {
+    top: 12%;
+    left: 18%;
+  }
+  
+  .floating-word:nth-child(2) {
+    top: 30%;
+    right: 12%;
+  }
+  
+  .floating-word:nth-child(3) {
+    bottom: 20%;
+    left: 10%;
+  }
+  
+  .floating-word:nth-child(4) {
+    top: 5%;
+    right: 20%;
+  }
+  
+  .floating-word:nth-child(5) {
+    top: 48%;
+    left: 5%;
+  }
+  
+  .floating-word:nth-child(6) {
+    bottom: 8%;
+    right: 18%;
+  }
+  
+  .floating-word:nth-child(7) {
+    top: 65%;
+    right: 8%;
+  }
+  
+  .floating-word:nth-child(8) {
+    top: 20%;
+    left: 35%;
+  }
+  
+  .floating-word:nth-child(9) {
+    bottom: 35%;
+    right: 25%;
+  }
+  
+  .floating-word:nth-child(10) {
+    top: 78%;
+    left: 30%;
+  }
+  
+  .floating-word:nth-child(11) {
+    top: 38%;
+    left: 72%;
+  }
+  
+  .floating-word:nth-child(12) {
+    bottom: 12%;
+    left: 55%;
+  }
+  
+  /* Comparsa e scomparsa */
+  
+  @keyframes word-appear {
+    0%, 100% {
+      opacity: 0;
+      transform: translateY(8px);
+    }
+  
+    15% {
+      opacity: 0.55;
+      transform: translateY(0);
+    }
+  
+    28% {
+      opacity: 0.55;
+      transform: translateY(-2px);
+    }
+  
+    45% {
+      opacity: 0;
+      transform: translateY(-8px);
+    }
+  }
+
+  @keyframes word-appear {
+    0%, 100% {
+      opacity: 0;
+      transform: translateY(8px);
+    }
+  
+    15% {
+      opacity: 0.55;
+      transform: translateY(0);
+    }
+  
+    28% {
+      opacity: 0.55;
+      transform: translateY(-2px);
+    }
+  
+    45% {
+      opacity: 0;
+      transform: translateY(-8px);
+    }
+  }
+  
+  /* Movimento leggero delle parole */
+  @keyframes word-float {
+    0% {
+      translate: 0 0;
+    }
+  
+    50% {
+      translate: 4px -5px;
+    }
+  
+    100% {
+      translate: -3px 3px;
+    }
+  }
+  
+  /* Versione mobile */
+  
+  @media (max-width: 768px) {
+    .floating-word {
+      font-size: 8px;
+      letter-spacing: 1.5px;
+    }
+  }
+  
